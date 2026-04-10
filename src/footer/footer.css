@@ -32,3 +32,31 @@
   margin: 2px 0;
 }
 
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;   /* hoos u dhig */
+    align-items: center;      /* center */
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-left h3 {
+    font-size: 18px;
+  }
+
+  .footer-right h4 {
+    font-size: 15px;
+  }
+
+  .footer-left p,
+  .footer-right p {
+    font-size: 13px;
+  }
+}

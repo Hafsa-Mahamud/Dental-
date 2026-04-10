@@ -1,4 +1,4 @@
-import "./hero.css";
+import "../hero/hero.css";
 
 function Hero() {
   return <>

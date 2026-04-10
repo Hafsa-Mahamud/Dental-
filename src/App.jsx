@@ -1,6 +1,6 @@
 import Header from "./header/Header"
 import Hero from "./hero/Hero"
-import "./service.css";
+import "./service/service.css";
 import Services from "./service/Service"
 import img3 from "../src/assets/img3.jpg"
 import img4 from "../src/assets/img4.jpg"

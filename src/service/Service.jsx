@@ -1,4 +1,4 @@
-import "./service.css";
+import "../service/service.css";
 
 function Services(props) {
     return <>

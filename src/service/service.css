@@ -1,6 +1,5 @@
 .boxs{
   background-color: #f0f9ff;
-  animation: anim 2ms  ease-in-out  ;
 } 
 .card {
   background-color: white;
@@ -43,18 +42,47 @@
   transform: translateY(-5px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
-@keyframes anim {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+
+
 .sawiro{
   display: flex;
   justify-content: space-between;
   /* gap: 30px; */
+}
+
+
+
+
+/* Tablet */
+@media (max-width: 768px) {
+  .sawiro {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 cards */
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .sawiro {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 card */
+    gap: 15px;
+    justify-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .card img {
+    height: 180px;
+  }
 }

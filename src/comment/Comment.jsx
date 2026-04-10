@@ -1,4 +1,4 @@
-import "./comment.css"
+import "../comment/comment.css"
 function Comment(){
     return <>
 

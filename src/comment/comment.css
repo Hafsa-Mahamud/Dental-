@@ -55,3 +55,40 @@
   background-color: #0284c7;
 }
 
+
+@media (max-width: 768px) {
+  .comment {
+    padding: 18px;
+  }
+
+  .comment h2 {
+    font-size: 22px;
+  }
+
+  .comment input,
+  .comment textarea {
+    font-size: 15px;
+  }
+}
+  /* Mobile */
+@media (max-width: 480px) {
+  .comment {
+    padding: 15px;
+    margin: 20px auto;
+  }
+
+  .comment h2 {
+    font-size: 20px;
+  }
+
+   .comment input,
+  .comment textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .comment button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

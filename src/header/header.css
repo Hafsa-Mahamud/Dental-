@@ -44,3 +44,38 @@
 .btn:hover {
   background-color: #e0f2fe;
 }
+
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+ .nav a {
+    margin: 10px 0;
+    font-size: 18px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav a {
+    margin: 0 15px;
+    font-size: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
